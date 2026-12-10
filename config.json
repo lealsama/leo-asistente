@@ -1,0 +1,101 @@
+﻿{
+  "nombre": "Leo",
+  "palabras_activacion": ["leo"],
+  "motor_voz": "edge",
+  "voz_kokoro": "em_alex",
+  "velocidad_kokoro": 1.0,
+  "voz": "es-ES-AlvaroNeural",
+  "voz_rate": "-8%",
+  "voz_pitch": "-5Hz",
+  "microfono": null,
+  "escucha": {
+    "calibrar_seg": 1.5,
+    "sensibilidad": 2.5,
+    "umbral_minimo": 150,
+    "silencio_fin_seg": 0.8,
+    "max_orden_seg": 8,
+    "espera_voz_seg": 5
+  },
+  "variantes_youtube": ["you tube", "y utopias", "y utopia", "utopias", "yu tub", "yu tube", "yutub", "yutube",
+                        "iutub", "iu tub", "iutube", "llu tu", "llutu", "llu tub", "llutub", "yu tu", "you tu", "iu tu",
+                        "jutub", "ju tub"],
+  "modelo_vosk": "models/vosk-model-small-es-0.42",
+  "rammap": {
+    "exe": "tools/RAMMap64.exe",
+    "pasos": ["-Ew", "-Es", "-Et"]
+  },
+  "lugares_busqueda": {
+    "": "C:\\Users\\Leonel Salinas",
+    "descargas": "C:\\Users\\Leonel Salinas\\Downloads",
+    "documentos": "C:\\Users\\Leonel Salinas\\OneDrive\\Documentos",
+    "escritorio": "C:\\Users\\Leonel Salinas\\OneDrive\\Escritorio",
+    "imagenes": "C:\\Users\\Leonel Salinas\\OneDrive\\Imágenes",
+    "fotos": "C:\\Users\\Leonel Salinas\\OneDrive\\Imágenes",
+    "videos": "C:\\Users\\Leonel Salinas\\Videos",
+    "musica": "C:\\Users\\Leonel Salinas\\Music",
+    "onedrive": "C:\\Users\\Leonel Salinas\\OneDrive",
+    "disco": "C:\\",
+    "disco c": "C:\\",
+    "la computadora": "C:\\",
+    "la pc": "C:\\",
+    "todo": "C:\\"
+  },
+  "ciudades": {
+    "comayagua": {"nombre": "Comayagua", "lat": 14.45577, "lon": -87.63968},
+    "san sebastian": {"nombre": "San Sebastián", "lat": 14.24582, "lon": -87.63981}
+  },
+  "ciudad_por_defecto": "comayagua",
+  "cerebro": {
+    "proveedor": "gemini",
+    "modelos": {"gemini": "gemini-4-hydrogen", "gemini_respaldo": ["gemini-3.8-flash", "gemini-3.5-flash-lite"],
+                "claude": "claude-opus-5-5"},
+    "memoria_charlas": 10
+  },
+  "atajos": {
+    "discord_mute": "ctrl+shift+f9",
+    "obs_grabar": "ctrl+shift+f11",
+    "obs_parar": "ctrl+shift+f12"
+  },
+  "modo_juego": {
+    "limpiar_ram": true,
+    "cerrar": []
+  },
+  "juegos": {
+    "valorant": "VALORANT",
+    "roblox": "Roblox Player",
+    "minecraft": "TLauncher",
+    "nikke": "NIKKE",
+    "skullgirls": "Skullgirls RPG de Lucha"
+  },
+  "programas": {
+    "bloc de notas": "notepad.exe",
+    "blog de notas": "notepad.exe",
+    "notas": "notepad.exe",
+    "calculadora": "calc.exe",
+    "explorador": "explorer.exe",
+    "archivos": "explorer.exe",
+    "explorador de archivos": "explorer.exe",
+    "carpeta": "explorer.exe",
+    "carpetas": "explorer.exe",
+    "mis archivos": "explorer.exe",
+    "navegador": "Brave",
+    "brave": "Brave",
+    "administrador de tareas": "taskmgr.exe",
+    "paint": "mspaint.exe",
+    "visual studio": "Visual Studio Code",
+    "vs code": "Visual Studio Code",
+    "obs": "OBS Studio",
+    "minecraft": "TLauncher",
+    "riot": "Riot Client",
+    "epic": "Epic Games Launcher",
+    "epic games": "Epic Games Launcher",
+    "g hub": "Logitech G HUB",
+    "geforce now": "NVIDIA GeForce NOW",
+    "davinci": "DaVinci Resolve",
+    "omen": "shell:AppsFolder\\AD2F1837.OMENCommandCenter_v10z8vjag6ke6!AD2F1837.OMENCommandCenter",
+    "omen gaming hub": "shell:AppsFolder\\AD2F1837.OMENCommandCenter_v10z8vjag6ke6!AD2F1837.OMENCommandCenter",
+    "control de ventiladores": "shell:AppsFolder\\AD2F1837.OMENCommandCenter_v10z8vjag6ke6!AD2F1837.OMENCommandCenter",
+    "ventiladores": "shell:AppsFolder\\AD2F1837.OMENCommandCenter_v10z8vjag6ke6!AD2F1837.OMENCommandCenter"
+  }
+}
+
